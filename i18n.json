@@ -2,7 +2,7 @@
 	"version": 1.8,
 	"locale": {
 		"source": "en",
-		"targets": ["de", "en", "fr", "nl", "cs", "es", "it", "fi", "pt-BR"]
+		"targets": ["de", "en", "fr", "nl", "cs", "es", "it", "fi", "pt-BR", "ro"]
 	},
 	"buckets": {
 		"json": {
